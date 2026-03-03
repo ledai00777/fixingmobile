@@ -8,6 +8,7 @@ import Footer from './Footer';
 export default function Hero() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [activeCity, setActiveCity] = useState('');
+  const [videoLoaded, setVideoLoaded] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
