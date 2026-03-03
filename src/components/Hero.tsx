@@ -72,10 +72,21 @@ export default function Hero() {
 
       <section className="hero">
         <div className="hero-video-wrap">
-          <video autoPlay muted loop playsInline preload="none">
-            <source src="https://res.cloudinary.com/dechikoa8/video/upload/v1772459273/background-video_ch132l.mp4" type="video/mp4" />
-          </video>
-        </div>
+  <video
+    autoPlay
+    muted
+    loop
+    playsInline
+    preload="auto"
+    onLoadedData={() => setVideoLoaded(true)}
+    className={`hero-video ${videoLoaded ? 'show' : 'hide'}`}
+  >
+    <source
+      src="https://res.cloudinary.com/dechikoa8/video/upload/v1772459273/background-video_ch132l.mp4"
+      type="video/mp4"
+    />
+  </video>
+</div>
         <div className="hero-overlay"></div>
         <div className="hero-lines"></div>
 
