@@ -864,13 +864,50 @@ body {
     letter-spacing: 0.14em;
   }
 
-  .profile-more-grid {
-    grid-template-columns: 1fr;
-    gap: 1.2rem;
-  }
-
   .profile-more-section {
     padding: 5rem 2rem;
+  }
+}
+
+/* Mobile-specific styles for "Hẹn thêm" section */
+@media (max-width: 768px) {
+  .profile-more-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .profile-more-card {
+    width: 100%;
+  }
+
+  .profile-more-img {
+    width: 100%;
+    aspect-ratio: 3/4;
+  }
+
+  .profile-more-info {
+    padding: 1.2rem;
+  }
+
+  .profile-more-name {
+    font-size: 1.4rem;
+  }
+
+  .profile-more-age {
+    font-size: 0.8rem;
+  }
+
+  .pms-label {
+    font-size: 0.62rem;
+  }
+
+  .pms-value {
+    font-size: 1.2rem;
+  }
+
+  .profile-more-tag {
+    font-size: 0.65rem;
+    padding: 0.35rem 0.75rem;
   }
 }
 
